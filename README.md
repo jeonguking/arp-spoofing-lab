@@ -105,4 +105,3 @@ arp -a 172.20.10.1
 - [RFC 826: Address Resolution Protocol](https://www.rfc-editor.org/rfc/rfc826)
 - [Linux `packet(7)`](https://man7.org/linux/man-pages/man7/packet.7.html)
 - [Linux kernel IP sysctl: `ip_forward`](https://www.kernel.org/doc/html/latest/networking/ip-sysctl.html)
-
